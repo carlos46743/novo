@@ -1,0 +1,7 @@
+{
+  "name": "Estudo Bíblico Diário",
+  "description": "Um aplicativo cristão moderno para estudo bíblico diário, devocionais, planos de leitura e quizzes, projetado para fortalecer sua fé diariamente.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

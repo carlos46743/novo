@@ -1,11 +1,26 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# Estudo Bíblico Diário ✝️
 
-  <h1>Built with AI Studio</h2>
+Este é um aplicativo de Estudo Bíblico Progressivo (PWA) moderno, desenvolvido com React e impulsionado pela inteligência artificial Gemini da Google.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Como publicar na Vercel
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1.  Crie um novo projeto na [Vercel](https://vercel.com).
+2.  Importe este repositório.
+3.  **Importante**: Vá em *Settings* > *Environment Variables* e adicione:
+    *   **Key**: `API_KEY`
+    *   **Value**: *Sua chave da API do Google AI Studio* (Obtenha em [aistudio.google.com](https://aistudio.google.com))
+4.  Clique em **Deploy**.
 
-</div>
+## Funcionalidades
+- **Devocional Diário**: Gerado por IA todas as manhãs.
+- **Áudio Imersivo**: Escute o estudo com vozes naturais.
+- **Quiz Bíblico**: Teste seus conhecimentos.
+- **PWA**: Instale no seu Android ou iPhone como um app nativo.
+- **Offline**: Funciona mesmo sem conexão estável.
+
+## Estrutura do Projeto
+- `index.html`: Ponto de entrada com Import Maps.
+- `App.tsx`: Lógica principal e roteamento.
+- `geminiService.ts`: Integração com os modelos Gemini 3 Flash e TTS.
+- `sw.js`: Service Worker para suporte offline.

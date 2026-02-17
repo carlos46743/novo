@@ -1,0 +1,17 @@
+{
+  "name": "Estudo Bíblico Diário",
+  "short_name": "Bíblia Diária",
+  "description": "Seu devocional cristão diário com áudio, quiz e planos de estudo.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#d97706",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2855/2855013.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
